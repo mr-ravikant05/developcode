@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio — DevlpCode</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="global.css">
+<link rel="stylesheet" href="pages.css">
+</head>
+<body>
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<nav class="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo">DevlpCode</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="services.html" class="nav-link">Services</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="portfolio.html" class="nav-link active">Portfolio</a></li>
+      <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="btn btn-primary nav-cta">Start Project</a>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+
+<section class="hero">
+  <div class="hero-bg">
+    <div class="hero-blob blob1"></div>
+    <div class="hero-blob blob2"></div>
+    <div class="hero-blob blob3"></div>
+    <div class="hero-dots"></div>
+  </div>
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-left">
+        <span class="hero-eyebrow">CASE STUDIES & PROJECTS</span>
+        <h1>Our Work</h1>
+        <p class="hero-subtitle">At DevlpCode, we develop high-performance web and mobile applications designed for speed, usability, and long-term growth.</p>
+        <div class="hero-btns">
+          <a href="contact.html" class="btn btn-primary">Start Your Project →</a>
+          <a href="blog.html" class="btn btn-ghost">View Blog</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="image-stack-single">
+        <img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400/4c6af063065537.5aad14955f42a.gif" 
+             alt="Service Support" class="img-main">
+        
+      </div>
+
+</section>
+
+<section class="portfolio-section">
+  <div class="container">
+    <div class="filter-row">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="web-apps">Web Apps</button>
+      <button class="filter-btn" data-filter="mobile">Mobile</button>
+      <button class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+      <button class="filter-btn" data-filter="saas">SaaS</button>
+      <button class="filter-btn" data-filter="ai">AI</button>
+    </div>
+    <div class="projects-grid">
+      <div class="project-card reveal" data-category="ecommerce">
+        <div class="project-img">
+          <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
+            <rect width="400" height="225" fill="#f0fdf4"/>
+            <rect x="40" y="30" width="200" height="120" rx="8" fill="#bbf7d0"/>
+            <rect x="60" y="50" width="80" height="8" rx="4" fill="#16a34a"/>
+            <rect x="60" y="66" width="120" height="6" rx="3" fill="#86efac"/>
+            <rect x="60" y="80" width="100" height="6" rx="3" fill="#86efac"/>
+            <rect x="60" y="110" width="60" height="24" rx="6" fill="#16a34a"/>
+            <rect x="260" y="40" width="100" height="100" rx="8" fill="#dcfce7"/>
+            <circle cx="310" cy="80" r="24" fill="#bbf7d0"/>
+            <path d="M298 80 L306 88 L322 72" stroke="#16a34a" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <rect x="40" y="170" width="40" height="30" rx="4" fill="#bbf7d0"/>
+            <rect x="90" y="170" width="40" height="30" rx="4" fill="#bbf7d0"/>
+            <rect x="140" y="170" width="40" height="30" rx="4" fill="#86efac"/>
+            <rect x="190" y="170" width="40" height="30" rx="4" fill="#bbf7d0"/>
+          </svg>
+          <div class="project-badge">E-Commerce</div>
+          <div class="project-overlay">
+            <h3>ShopEase</h3>
+            <a href="#case-studies" class="overlay-link">View Case Study →</a>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-title">ShopEase</div>
+          <div class="project-desc">India's fastest growing organic marketplace — built from scratch.</div>
+          <div class="tech-tags">
+            <span class="tech-tag">React</span><span class="tech-tag">Node.js</span><span class="tech-tag">Razorpay</span><span class="tech-tag">MongoDB</span>
+          </div>
+        </div>
+      </div>
+      <div class="project-card reveal" style="--i:1" data-category="saas">
+        <div class="project-img">
+          <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
+            <rect width="400" height="225" fill="#eff6ff"/>
+            <rect x="30" y="20" width="340" height="180" rx="10" fill="#dbeafe"/>
+            <rect x="50" y="40" width="60" height="140" rx="6" fill="#93c5fd"/>
+            <rect x="130" y="80" width="240" height="8" rx="4" fill="#60a5fa"/>
+            <rect x="130" y="98" width="200" height="6" rx="3" fill="#bfdbfe"/>
+            <rect x="130" y="114" width="160" height="6" rx="3" fill="#bfdbfe"/>
+            <rect x="130" y="130" width="180" height="6" rx="3" fill="#bfdbfe"/>
+            <rect x="130" y="146" width="140" height="6" rx="3" fill="#bfdbfe"/>
+            <circle cx="72" cy="70" r="14" fill="#3b82f6" opacity="0.7"/>
+            <rect x="58" y="92" width="28" height="4" rx="2" fill="#93c5fd"/>
+            <rect x="58" y="100" width="28" height="4" rx="2" fill="#93c5fd"/>
+            <rect x="58" y="120" width="28" height="4" rx="2" fill="#93c5fd"/>
+            <rect x="58" y="128" width="28" height="4" rx="2" fill="#93c5fd"/>
+          </svg>
+          <div class="project-badge">SaaS</div>
+          <div class="project-overlay">
+            <h3>TaskFlow SaaS</h3>
+            <a href="404-portfolio.html" class="overlay-link">View Case Study →</a>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-title">TaskFlow SaaS</div>
+          <div class="project-desc">Agile project management platform for distributed software teams.</div>
+          <div class="tech-tags">
+            <span class="tech-tag">Vue</span><span class="tech-tag">Python</span><span class="tech-tag">PostgreSQL</span>
+          </div>
+        </div>
+      </div>
+      <div class="project-card reveal" style="--i:2" data-category="mobile">
+        <div class="project-img">
+          <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
+            <rect width="400" height="225" fill="#fff7ed"/>
+            <rect x="150" y="15" width="100" height="195" rx="16" fill="#fed7aa"/>
+            <rect x="158" y="30" width="84" height="148" rx="8" fill="#fff"/>
+            <circle cx="200" cy="200" r="6" fill="#f97316"/>
+            <rect x="166" y="42" width="68" height="8" rx="3" fill="#fb923c"/>
+            <rect x="166" y="58" width="40" height="36" rx="4" fill="#fed7aa"/>
+            <rect x="214" y="58" width="40" height="36" rx="4" fill="#fde8c8"/>
+            <rect x="166" y="102" width="68" height="4" rx="2" fill="#fed7aa"/>
+            <rect x="166" y="110" width="50" height="4" rx="2" fill="#fde8c8"/>
+            <rect x="166" y="126" width="68" height="24" rx="4" fill="#f97316"/>
+            <circle cx="80" cy="80" r="40" fill="#fde8c8" opacity="0.6"/>
+            <circle cx="320" cy="140" r="30" fill="#fde8c8" opacity="0.5"/>
+          </svg>
+          <div class="project-badge">Mobile</div>
+          <div class="project-overlay">
+            <h3>HealthTrack Mobile</h3>
+            <a href="404-portfolio.html" class="overlay-link">View Case Study →</a>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-title">HealthTrack Mobile</div>
+          <div class="project-desc">Health & fitness tracking app featured on Google Play Store.</div>
+          <div class="tech-tags">
+            <span class="tech-tag">Flutter</span><span class="tech-tag">Firebase</span><span class="tech-tag">Dart</span>
+          </div>
+        </div>
+      </div>
+      <div class="project-card reveal" data-category="ecommerce">
+        <div class="project-img">
+          <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
+            <rect width="400" height="225" fill="#f0fdf4"/>
+            <circle cx="200" cy="112" r="80" fill="#bbf7d0" opacity="0.5"/>
+            <rect x="160" y="60" width="80" height="100" rx="8" fill="#86efac"/>
+            <path d="M180 80 L200 100 L220 80" stroke="white" stroke-width="3" fill="none"/>
+            <path d="M200 100 L200 130" stroke="white" stroke-width="3"/>
+            <circle cx="200" cy="150" r="10" fill="#16a34a"/>
+            <rect x="50" y="90" width="80" height="50" rx="8" fill="#dcfce7"/>
+            <rect x="270" y="90" width="80" height="50" rx="8" fill="#dcfce7"/>
+            <rect x="60" y="106" width="60" height="6" rx="3" fill="#86efac"/>
+            <rect x="60" y="118" width="40" height="6" rx="3" fill="#86efac"/>
+            <rect x="280" y="106" width="60" height="6" rx="3" fill="#86efac"/>
+            <rect x="280" y="118" width="40" height="6" rx="3" fill="#86efac"/>
+          </svg>
+          <div class="project-badge">E-Commerce</div>
+          <div class="project-overlay">
+            <h3>GreenCart</h3>
+            <a href="404-portfolio.html" class="overlay-link">View Case Study →</a>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-title">GreenCart</div>
+          <div class="project-desc">Organic food delivery platform with real-time inventory management.</div>
+          <div class="tech-tags">
+            <span class="tech-tag">Next.js</span><span class="tech-tag">Stripe</span><span class="tech-tag">MongoDB</span>
+          </div>
+        </div>
+      </div>
+      <div class="project-card reveal" style="--i:1" data-category="web-apps">
+        <div class="project-img">
+          <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
+            <rect width="400" height="225" fill="#0f172a"/>
+            <rect x="20" y="20" width="360" height="180" rx="8" fill="#1e293b"/>
+            <rect x="30" y="30" width="80" height="160" rx="4" fill="#334155"/>
+            <rect x="40" y="50" width="60" height="6" rx="2" fill="#60a5fa"/>
+            <rect x="40" y="65" width="40" height="4" rx="2" fill="#475569"/>
+            <rect x="40" y="90" width="60" height="4" rx="2" fill="#475569"/>
+            <rect x="40" y="104" width="50" height="4" rx="2" fill="#475569"/>
+            <rect x="40" y="118" width="55" height="4" rx="2" fill="#3b82f6" opacity="0.7"/>
+            <rect x="120" y="30" width="250" height="70" rx="4" fill="#1e3a5f"/>
+            <path d="M130 90 L160 60 L190 75 L220 45 L250 65 L280 50 L310 70 L350 40" stroke="#3b82f6" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <circle cx="160" cy="60" r="3" fill="#60a5fa"/>
+            <circle cx="220" cy="45" r="3" fill="#60a5fa"/>
+            <circle cx="280" cy="50" r="3" fill="#60a5fa"/>
+            <rect x="120" y="110" width="115" height="80" rx="4" fill="#1e3a5f"/>
+            <rect x="245" y="110" width="125" height="80" rx="4" fill="#1e3a5f"/>
+            <rect x="130" y="120" width="95" height="6" rx="2" fill="#334155"/>
+            <rect x="130" y="135" width="40" height="30" rx="3" fill="#3b82f6" opacity="0.6"/>
+            <rect x="178" y="135" width="40" height="30" rx="3" fill="#1d4ed8" opacity="0.5"/>
+          </svg>
+          <div class="project-badge">Web Apps</div>
+          <div class="project-overlay">
+            <h3>FinDash</h3>
+            <a href="#case-studies" class="overlay-link">View Case Study →</a>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-title">FinDash</div>
+          <div class="project-desc">Financial analytics dashboard tracking ₹2Cr+ in transactions monthly.</div>
+          <div class="tech-tags">
+            <span class="tech-tag">React</span><span class="tech-tag">D3.js</span><span class="tech-tag">AWS</span><span class="tech-tag">Node.js</span>
+          </div>
+        </div>
+      </div>
+      <div class="project-card reveal" style="--i:2" data-category="ai">
+        <div class="project-img">
+          <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
+            <rect width="400" height="225" fill="#1e1b4b"/>
+            <circle cx="200" cy="112" r="70" fill="#312e81" opacity="0.5"/>
+            <circle cx="200" cy="112" r="45" fill="#4338ca" opacity="0.4"/>
+            <circle cx="200" cy="112" r="22" fill="#6366f1"/>
+            <line x1="200" y1="90" x2="200" y2="70" stroke="#a5b4fc" stroke-width="2"/>
+            <line x1="200" y1="134" x2="200" y2="154" stroke="#a5b4fc" stroke-width="2"/>
+            <line x1="178" y1="112" x2="158" y2="112" stroke="#a5b4fc" stroke-width="2"/>
+            <line x1="222" y1="112" x2="242" y2="112" stroke="#a5b4fc" stroke-width="2"/>
+            <circle cx="200" cy="65" r="6" fill="#818cf8"/>
+            <circle cx="200" cy="159" r="6" fill="#818cf8"/>
+            <circle cx="153" cy="112" r="6" fill="#818cf8"/>
+            <circle cx="247" cy="112" r="6" fill="#818cf8"/>
+            <rect x="30" y="60" width="90" height="40" rx="8" fill="#312e81"/>
+            <rect x="40" y="70" width="70" height="6" rx="2" fill="#6366f1"/>
+            <rect x="40" y="82" width="50" height="5" rx="2" fill="#4338ca"/>
+            <rect x="280" y="120" width="90" height="40" rx="8" fill="#312e81"/>
+            <rect x="290" y="130" width="70" height="6" rx="2" fill="#6366f1"/>
+            <rect x="290" y="142" width="50" height="5" rx="2" fill="#4338ca"/>
+          </svg>
+          <div class="project-badge">AI</div>
+          <div class="project-overlay">
+            <h3>AutoBot AI</h3>
+            <a href="404-portfolio.html" class="overlay-link">View Case Study →</a>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-title">AutoBot AI</div>
+          <div class="project-desc">LLM-powered customer support chatbot handling 10k+ queries daily.</div>
+          <div class="tech-tags">
+            <span class="tech-tag">Python</span><span class="tech-tag">OpenAI API</span><span class="tech-tag">FastAPI</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="case-studies" class="case-studies">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:clamp(48px,6vw,72px)">
+      <span class="section-eyebrow">DEEP DIVES</span>
+      <h2 class="section-title gradient-text">In-Depth Case Studies</h2>
+    </div>
+    <div class="case-study reveal">
+      <div class="case-img">
+        <svg viewBox="0 0 580 360" xmlns="http://www.w3.org/2000/svg">
+          <rect width="580" height="360" fill="#f0fdf4"/>
+          <rect x="40" y="40" width="240" height="180" rx="12" fill="#bbf7d0"/>
+          <rect x="60" y="60" width="100" height="12" rx="4" fill="#16a34a"/>
+          <rect x="60" y="82" width="180" height="8" rx="3" fill="#86efac"/>
+          <rect x="60" y="98" width="140" height="8" rx="3" fill="#86efac"/>
+          <rect x="60" y="130" width="64" height="36" rx="8" fill="#16a34a"/>
+          <rect x="136" y="130" width="64" height="36" rx="8" fill="#dcfce7" style="stroke:#16a34a;stroke-width:1.5"/>
+          <rect x="300" y="40" width="240" height="80" rx="12" fill="#dcfce7"/>
+          <rect x="300" y="136" width="115" height="84" rx="12" fill="#dcfce7"/>
+          <rect x="425" y="136" width="115" height="84" rx="12" fill="#dcfce7"/>
+          <circle cx="360" cy="78" r="20" fill="#16a34a" opacity="0.7"/>
+          <path d="M350 78 L357 85 L372 70" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <rect x="316" y="155" width="83" height="8" rx="3" fill="#86efac"/>
+          <rect x="316" y="171" width="65" height="8" rx="3" fill="#86efac"/>
+          <rect x="441" y="155" width="83" height="8" rx="3" fill="#86efac"/>
+          <rect x="441" y="171" width="65" height="8" rx="3" fill="#86efac"/>
+          <rect x="40" y="240" width="500" height="80" rx="12" fill="#dcfce7"/>
+          <rect x="60" y="258" width="460" height="8" rx="3" fill="#86efac"/>
+          <rect x="60" y="274" width="380" height="8" rx="3" fill="#86efac"/>
+          <rect x="60" y="290" width="420" height="8" rx="3" fill="#86efac"/>
+        </svg>
+      </div>
+      <div class="case-text">
+        <span class="case-badge">E-Commerce</span>
+        <h3>How We Built ShopEase — India's Fastest Growing Organic Marketplace</h3>
+        <p>ShopEase came to us as a concept: an organic food marketplace that could compete with established players on both trust and speed. We architected a full-stack platform with real-time inventory sync, a sub-2s checkout flow, and multi-vendor capability from the ground up.</p>
+        <p>The result? A platform that scaled from 0 to 50,000 monthly orders in its first year, with 99.9% uptime across all peak sale periods including a Diwali campaign that saw 6× normal traffic.</p>
+        <div class="case-tags">
+          <span class="tech-tag">React</span><span class="tech-tag">Node.js</span><span class="tech-tag">Razorpay</span><span class="tech-tag">MongoDB</span><span class="tech-tag">Redis</span>
+        </div>
+        <div class="case-results">
+          <div class="result-item"><div class="result-num">3.2×</div><div class="result-label">Conversion rate</div></div>
+          <div class="result-item"><div class="result-num">99.9%</div><div class="result-label">Uptime</div></div>
+          <div class="result-item"><div class="result-num">50k</div><div class="result-label">Monthly orders</div></div>
+        </div>
+        <a href="contact.html" class="case-link">Start a Similar Project →</a>
+      </div>
+    </div>
+    <div class="case-study reverse reveal">
+      <div class="case-img">
+        <svg viewBox="0 0 580 360" xmlns="http://www.w3.org/2000/svg">
+          <rect width="580" height="360" fill="#0f172a"/>
+          <rect x="20" y="20" width="540" height="320" rx="12" fill="#1e293b"/>
+          <rect x="40" y="40" width="120" height="280" rx="6" fill="#334155"/>
+          <rect x="52" y="56" width="96" height="8" rx="3" fill="#60a5fa"/>
+          <rect x="52" y="72" width="70" height="6" rx="2" fill="#475569"/>
+          <rect x="52" y="100" width="96" height="6" rx="2" fill="#475569"/>
+          <rect x="52" y="114" width="80" height="6" rx="2" fill="#3b82f6" opacity="0.5"/>
+          <rect x="52" y="130" width="96" height="6" rx="2" fill="#475569"/>
+          <rect x="52" y="144" width="60" height="6" rx="2" fill="#3b82f6" opacity="0.5"/>
+          <rect x="180" y="40" width="360" height="140" rx="6" fill="#0f2240"/>
+          <path d="M200 150 L240 100 L280 120 L320 80 L360 105 L400 75 L440 95 L480 60 L520 80" stroke="#3b82f6" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="320" cy="80" r="5" fill="#60a5fa"/>
+          <circle cx="400" cy="75" r="5" fill="#60a5fa"/>
+          <circle cx="480" cy="60" r="5" fill="#60a5fa"/>
+          <rect x="180" y="196" width="172" height="124" rx="6" fill="#0f2240"/>
+          <rect x="368" y="196" width="172" height="124" rx="6" fill="#0f2240"/>
+          <rect x="194" y="214" width="80" height="8" rx="3" fill="#334155"/>
+          <rect x="194" y="228" width="50" height="40" rx="4" fill="#1d4ed8" opacity="0.6"/>
+          <rect x="250" y="228" width="50" height="40" rx="4" fill="#1e3a5f"/>
+          <rect x="312" y="228" width="36" height="40" rx="4" fill="#1e3a5f"/>
+          <rect x="382" y="214" width="140" height="8" rx="3" fill="#334155"/>
+          <rect x="382" y="230" width="144" height="6" rx="2" fill="#475569"/>
+          <rect x="382" y="244" width="120" height="6" rx="2" fill="#475569"/>
+          <rect x="382" y="258" width="130" height="6" rx="2" fill="#475569"/>
+          <rect x="382" y="272" width="100" height="6" rx="2" fill="#475569"/>
+        </svg>
+      </div>
+      <div class="case-text">
+        <span class="case-badge">Web Apps</span>
+        <h3>FinDash — Real-Time Financial Analytics for a Growing Fintech</h3>
+        <p>FinDash needed a dashboard that could display live financial data for hundreds of concurrent users without latency. We built a WebSocket-driven React frontend backed by a highly optimized PostgreSQL schema with sub-200ms query times at scale.</p>
+        <p>The platform now tracks over ₹2 crore in monthly transactions, serving finance teams across three states with role-based access, custom report exports, and anomaly alerting.</p>
+        <div class="case-tags">
+          <span class="tech-tag">React</span><span class="tech-tag">D3.js</span><span class="tech-tag">Node.js</span><span class="tech-tag">AWS</span><span class="tech-tag">PostgreSQL</span>
+        </div>
+        <div class="case-results">
+          <div class="result-item"><div class="result-num">40%</div><div class="result-label">Faster reporting</div></div>
+          <div class="result-item"><div class="result-num">₹2Cr+</div><div class="result-label">Tracked monthly</div></div>
+          <div class="result-item"><div class="result-num">200ms</div><div class="result-label">Avg API response</div></div>
+        </div>
+        <a href="contact.html" class="case-link">Start a Similar Project →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-banner">
+  <div class="container cta-inner">
+    <h2>Ready to Build Something Amazing?</h2>
+    <p>Let's turn your idea into a product that users love.</p>
+    <div class="cta-btns">
+      <a href="contact.html" class="btn btn-white">Start a Project</a>
+      <a href="contact.html" class="btn btn-ghost">Schedule a Free Call</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <a href="index.html" class="logo footer-logo">DevlpCode</a>
+      <p class="footer-tagline">Building digital excellence,<br>one project at a time.</p>
+      <div class="social-links">
+        <a href="#" class="social-icon" aria-label="LinkedIn"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
+        <a href="#" class="social-icon" aria-label="GitHub"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg></a>
+        <a href="#" class="social-icon" aria-label="Twitter"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg></a>
+        <a href="#" class="social-icon" aria-label="Instagram"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4 class="footer-heading">Services</h4>
+      <ul><li><a href="services.html">Web Development</a></li><li><a href="services.html">Mobile Apps</a></li><li><a href="services.html">Cloud & DevOps</a></li><li><a href="services.html">E-Commerce</a></li><li><a href="services.html">AI & Automation</a></li><li><a href="services.html">UI/UX Design</a></li></ul>
+    </div>
+    <div class="footer-col">
+      <h4 class="footer-heading">Company</h4>
+      <ul><li><a href="about.html">About</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li><li><a href="#">Careers</a></li></ul>
+    </div>
+    <div class="footer-col">
+      <h4 class="footer-heading">Contact</h4>
+      <p>hello@devlpcode.com</p><p>+91 98877 63665</p><p>Bawal, Haryana, India 123401</p><p>Mon–Fri, 10am–7pm IST</p>
+    </div>
+  </div>
+  <div class="footer-bottom"><div class="container"><p>© 2025 DevlpCode. All rights reserved. | <a href="legal.html">Privacy Policy</a> | <a href="legal.html">Terms of Service</a></p></div></div>
+</footer>
+
+
+
+<script src="global.js"></script>
+<script src="pages.js"></script>
+</body>
+</html>

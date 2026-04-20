@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pricing — DevlpCode</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="global.css">
+<link rel="stylesheet" href="pages.css">
+<link rel="stylesheet" href="legal.css">
+</head>
+<body>
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<nav class="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo">DevlpCode</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="services.html" class="nav-link">Services</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+      <li><a href="pricing.html" class="nav-link active">Pricing</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="btn btn-primary nav-cta">Start Project</a>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="legal-hero">
+  <div class="legal-hero-blob lhb1"></div>
+  <div class="legal-hero-blob lhb2"></div>
+  <div class="container legal-hero-inner">
+    
+    <div class="legal-hero-badge">
+      NO HIDDEN FEES, NO SURPRISES
+    </div>
+
+    <h1>Choose a Plan<br> <span>Start Building Today.</span></h1>
+
+    <p class="legal-hero-sub">
+      Get transparent, scalable pricing designed to fit your project needs—whether you're starting small or building big. Choose a plan and move forward with confidence.
+    </p>
+
+  </div>
+</div>
+
+<section class="pricing-section">
+  <div class="container">
+    <div class="pricing-header">
+      <span class="section-eyebrow">CHOOSE YOUR MODEL</span>
+      <h2 class="section-title gradient-text">Simple, Honest Pricing</h2>
+    </div>
+    <div class="toggle-wrap">
+      <button class="toggle-btn active" id="toggleProject">Project-Based</button>
+      <button class="toggle-btn" id="toggleRetainer">Monthly Retainer</button>
+    </div>
+    <div class="pricing-grid" id="pricingGrid">
+      <!-- Cards rendered by JS -->
+    </div>
+  </div>
+</section>
+
+<section class="comparison">
+  <div class="container">
+    <div class="comparison-header">
+      <span class="section-eyebrow">SIDE BY SIDE</span>
+      <h2 class="section-title gradient-text">Feature Comparison</h2>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>Starter</th>
+            <th class="col-highlight">Professional</th>
+            <th>Enterprise</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Source code handover</td><td><span class="check-yes">✓</span></td><td class="col-highlight"><span class="check-yes">✓</span></td><td><span class="check-yes">✓</span></td></tr>
+          <tr><td>Post-launch support</td><td>15 days</td><td class="col-highlight">30 days</td><td>90 days</td></tr>
+          <tr><td>No. of revisions</td><td>2</td><td class="col-highlight">5</td><td>Unlimited</td></tr>
+          <tr><td>Dedicated PM</td><td><span class="check-no">—</span></td><td class="col-highlight"><span class="check-yes">✓</span></td><td><span class="check-yes">✓</span></td></tr>
+          <tr><td>Custom design</td><td><span class="check-no">—</span></td><td class="col-highlight"><span class="check-yes">✓</span></td><td><span class="check-yes">✓</span></td></tr>
+          <tr><td>API integration</td><td>Basic</td><td class="col-highlight">Advanced</td><td>Custom</td></tr>
+          <tr><td>Mobile responsive</td><td><span class="check-yes">✓</span></td><td class="col-highlight"><span class="check-yes">✓</span></td><td><span class="check-yes">✓</span></td></tr>
+          <tr><td>SEO optimization</td><td>Basic</td><td class="col-highlight">Full</td><td>Advanced</td></tr>
+          <tr><td>CMS integration</td><td><span class="check-no">—</span></td><td class="col-highlight"><span class="check-yes">✓</span></td><td><span class="check-yes">✓</span></td></tr>
+          <tr><td>Priority support</td><td><span class="check-no">—</span></td><td class="col-highlight"><span class="check-no">—</span></td><td><span class="check-yes">✓</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="why-us">
+  <div class="container">
+    <div class="why-header">
+      <span class="section-eyebrow" style="color:rgba(0,212,255,0.8)">WHY DEVLPCODE</span>
+      <h2 class="section-title gradient-text">You're in Good Hands</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <div class="why-icon">🔒</div>
+        <h3>No Hidden Costs</h3>
+        <p>Price quoted is price paid. Any scope changes are discussed and approved before implementation.</p>
+      </div>
+      <div class="why-card reveal" style="--i:1">
+        <div class="why-icon">⚡</div>
+        <h3>Fast Delivery</h3>
+        <p>Agile sprints with fixed delivery windows. No endless delays — we ship on time, every time.</p>
+      </div>
+      <div class="why-card reveal" style="--i:2">
+        <div class="why-icon">🤝</div>
+        <h3>Dedicated Account Manager</h3>
+        <p>One point of contact for everything. Always available on WhatsApp, email, or call.</p>
+      </div>
+      <div class="why-card reveal" style="--i:3">
+        <div class="why-icon">🔧</div>
+        <h3>Free 30-Day Support</h3>
+        <p>Post-launch bugs fixed at no charge. We don't walk away after delivery — we stay until you're confident.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="container">
+    <div class="faq-header">
+      <span class="section-eyebrow">GOT QUESTIONS?</span>
+      <h2 class="section-title gradient-text">Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q">What's included in the price?<svg class="faq-chevron" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></div>
+        <div class="faq-a"><div class="faq-a-inner">Every plan includes full-stack development, QA testing, deployment, source code handover, and post-launch support. Starter plans cover the core product; Professional and Enterprise add dedicated PM, custom design, advanced integrations, and extended support.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Do you require a deposit upfront?<svg class="faq-chevron" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></div>
+        <div class="faq-a"><div class="faq-a-inner">Yes — we require a 30% deposit to begin. Milestones are billed at project midpoint (40%) and final delivery (30%). For retainer plans, billing is monthly in advance via bank transfer, UPI, or Razorpay.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Can I request changes during development?<svg class="faq-chevron" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></div>
+        <div class="faq-a"><div class="faq-a-inner">Absolutely. Minor changes within scope are accommodated at no extra cost. Significant scope changes are quoted transparently before proceeding. We operate on trust — if something isn't right, we'll fix it.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Do you sign an NDA?<svg class="faq-chevron" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></div>
+        <div class="faq-a"><div class="faq-a-inner">Yes, we sign mutual NDAs for all projects. Your idea and business logic remain strictly confidential. We can sign your template or provide ours. IP ownership is fully transferred to you upon final payment.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">How long does a typical project take?<svg class="faq-chevron" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></div>
+        <div class="faq-a"><div class="faq-a-inner">Starter projects typically take 3–5 weeks. Professional (full-stack apps) run 6–12 weeks. Enterprise projects are scoped individually. We provide a detailed timeline during the discovery phase — no guessing.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Do you offer post-launch support?<svg class="faq-chevron" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></div>
+        <div class="faq-a"><div class="faq-a-inner">All plans include complimentary post-launch support (15–90 days depending on plan). After that, we offer Monthly Retainer plans for ongoing maintenance, feature development, and priority support. Many clients stay with us long-term.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-banner">
+  <div class="container cta-inner">
+    <h2>Ready to Build Something Amazing?</h2>
+    <p>Let's turn your idea into a product that users love.</p>
+    <div class="cta-btns">
+      <a href="contact.html" class="btn btn-white">Start a Project</a>
+      <a href="contact.html" class="btn btn-ghost">Schedule a Free Call</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <a href="index.html" class="logo footer-logo">DevlpCode</a>
+      <p class="footer-tagline">Building digital excellence,<br>one project at a time.</p>
+      <div class="social-links">
+        <a href="#" class="social-icon" aria-label="LinkedIn"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
+        <a href="#" class="social-icon" aria-label="GitHub"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg></a>
+        <a href="#" class="social-icon" aria-label="Twitter"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg></a>
+        <a href="#" class="social-icon" aria-label="Instagram"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4 class="footer-heading">Services</h4>
+      <ul><li><a href="services.html">Web Development</a></li><li><a href="services.html">Mobile Apps</a></li><li><a href="services.html">Cloud & DevOps</a></li><li><a href="services.html">E-Commerce</a></li><li><a href="services.html">AI & Automation</a></li><li><a href="services.html">UI/UX Design</a></li></ul>
+    </div>
+    <div class="footer-col">
+      <h4 class="footer-heading">Company</h4>
+      <ul><li><a href="about.html">About</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li><li><a href="#">Careers</a></li></ul>
+    </div>
+    <div class="footer-col">
+      <h4 class="footer-heading">Contact</h4>
+      <p>hello@devlpcode.com</p><p>+91 98877 63665</p><p>Bawal, Haryana, India 123401</p><p>Mon–Fri, 10am–7pm IST</p>
+    </div>
+  </div>
+  <div class="footer-bottom"><div class="container"><p>© 2025 DevlpCode. All rights reserved. | <a href="legal.html">Privacy Policy</a> | <a href="legal.html">Terms of Service</a></p></div></div>
+</footer>
+
+
+
+<script src="global.js"></script>
+<script src="pages.js"></script>
+</body>
+</html>

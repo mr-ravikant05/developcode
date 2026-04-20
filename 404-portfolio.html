@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coming Soon — Case Study</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f9f9f9;
+      color: #1a1a1a;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      padding: 24px 40px;
+      border-bottom: 1px solid #e5e5e5;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: -.01em;
+      color: #1a1a1a;
+    }
+
+    .badge {
+      font-size: 12px;
+      font-weight: 500;
+      color: #6b7280;
+      background: #efefef;
+      border-radius: 20px;
+      padding: 4px 12px;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 60px 40px;
+    }
+
+    .card {
+      max-width: 480px;
+      width: 100%;
+      text-align: center;
+    }
+
+    .error-code {
+      font-size: 13px;
+      font-weight: 500;
+      color: #9ca3af;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 32px;
+      font-weight: 600;
+      letter-spacing: -.02em;
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    p {
+      font-size: 15px;
+      color: #6b7280;
+      line-height: 1.7;
+      margin-bottom: 36px;
+    }
+
+    .divider {
+      width: 48px;
+      height: 2px;
+      background: #1a1a1a;
+      margin: 0 auto 36px;
+      border-radius: 2px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 11px 24px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 500;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background .2s, color .2s;
+    }
+
+    .btn-primary {
+      background: #1a1a1a;
+      color: #fff;
+      border: 1px solid #1a1a1a;
+    }
+    .btn-primary:hover { background: #333; }
+
+    .btn-secondary {
+      background: transparent;
+      color: #1a1a1a;
+      border: 1px solid #d1d5db;
+    }
+    .btn-secondary:hover { background: #f3f4f6; }
+
+    footer {
+      padding: 20px 40px;
+      border-top: 1px solid #e5e5e5;
+      text-align: center;
+      font-size: 12px;
+      color: #9ca3af;
+    }
+
+    @media (max-width: 480px) {
+      header, footer { padding: 20px 24px; }
+      main { padding: 40px 24px; }
+      h1 { font-size: 26px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">Portfolio — Case Studies</div>
+    <span class="badge">In Progress</span>
+  </header>
+
+  <main>
+    <div class="card">
+      <div class="error-code">404 — Page Not Found</div>
+      <h1>Case Study Coming Soon</h1>
+      <div class="divider"></div>
+      <p>
+        This case study is currently being built and documented.
+        It will be published here shortly. Thanks for your patience.
+      </p>
+      <div class="actions">
+        <a href="javascript:history.back()" class="btn btn-primary">← Go Back</a>
+        <a href="index.html" class="btn btn-secondary">Home</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>© 2025 · All rights reserved</footer>
+
+</body>
+</html>

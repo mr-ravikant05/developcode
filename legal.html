@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy &amp; Terms of Service — DevlpCode</title>
+<meta name="description" content="DevlpCode's Privacy Policy and Terms of Service. Understanding how we collect, use, and protect your data, and the terms governing our services.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="global.css">
+<link rel="stylesheet" href="pages.css">
+<link rel="stylesheet" href="legal.css">
+
+</head>
+<body>
+
+<!-- CURSOR -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo">DevlpCode</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="services.html" class="nav-link">Services</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+      <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="btn btn-primary nav-cta">Start Project</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="legal-hero">
+  <div class="legal-hero-blob lhb1"></div>
+  <div class="legal-hero-blob lhb2"></div>
+  <div class="container legal-hero-inner">
+    <div class="legal-hero-badge">
+      <svg width="12" height="12" fill="currentColor" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      Legal Documents
+    </div>
+    <h1>Privacy Policy &amp;<br><span>Terms of Service</span></h1>
+    <p class="legal-hero-sub">Transparent policies governing how DevlpCode collects your data, protects your privacy, and delivers our services.</p>
+    <div class="legal-meta">
+      <div class="legal-meta-item">
+        <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        Effective: 1 January 2025
+      </div>
+      <div class="legal-meta-item">
+        <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        Last Updated: 1 April 2025
+      </div>
+      <div class="legal-meta-item">
+        <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Bawal, Haryana, India
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TAB BAR -->
+<div class="tab-bar">
+  <div class="container">
+    <div class="tab-bar-inner">
+      <button class="tab-btn active" data-tab="privacy" onclick="switchTab('privacy')">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        Privacy Policy
+      </button>
+      <button class="tab-btn" data-tab="terms" onclick="switchTab('terms')">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        Terms of Service
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- MAIN LAYOUT -->
+<div class="legal-layout" id="legalLayout">
+
+  <!-- SIDEBAR -->
+  <aside class="legal-sidebar" id="legalSidebar">
+    <!-- Injected by JS -->
+  </aside>
+
+  <!-- CONTENT -->
+  <main class="legal-content">
+
+    <!-- ═══════════════════════════════════════
+         PRIVACY POLICY PANEL
+    ═══════════════════════════════════════ -->
+    <div class="tab-panel active" id="panel-privacy">
+
+      <button class="mobile-toc-toggle" id="mobileTocToggle" onclick="toggleMobileToc()">
+        📋 Jump to Section
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="mobile-toc-panel" id="mobileTocPanel"></div>
+
+      <div class="legal-actions">
+        <span class="legal-actions-label">This document was last updated on <strong>1 April 2025</strong></span>
+        <button class="action-btn" onclick="window.print()">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          Print / Save PDF
+        </button>
+        <a href="mailto:ravikantnarnolia@gmail.com" class="action-btn">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Email Legal Team
+        </a>
+      </div>
+
+      <div class="effective-banner">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        This Privacy Policy applies to all services, websites, and products operated by DevlpCode (registered as Devlp Code Technologies, Bawal, Haryana, India). By using our services, you acknowledge that you have read and understood this policy.
+      </div>
+
+      <!-- 1. INTRODUCTION -->
+      <div class="legal-section" id="pp-1">
+        <div class="legal-section-num"><div class="num-badge">1</div><span class="section-num-text">Section 1</span></div>
+        <h2>Introduction &amp; Who We Are</h2>
+        <p>DevlpCode ("we," "us," or "our") is a software development agency incorporated and operating from Bawal, Haryana, India. We provide custom web development, mobile application development, cloud infrastructure, UI/UX design, e-commerce solutions, and AI automation services to clients across India and internationally.</p>
+        <p>This Privacy Policy explains how DevlpCode collects, processes, stores, shares, and protects your personal information when you:</p>
+        <ul>
+          <li>Visit our website at <strong>www.devlpcode.com</strong> or any of our subdomains</li>
+          <li>Submit a contact, enquiry, or project brief form</li>
+          <li>Engage us for any professional service or project</li>
+          <li>Subscribe to our newsletter or blog updates</li>
+          <li>Communicate with us via email, phone, WhatsApp, or social media</li>
+          <li>Access any digital product, portal, or tool we provide to you</li>
+        </ul>
+        <div class="info-box blue">
+          <div class="info-box-icon">ℹ️</div>
+          <div class="info-box-text"><strong>Data Controller</strong>If you are located in India, the European Union, or the United Kingdom, DevlpCode acts as the Data Controller for your personal data as defined under the Information Technology (Amendment) Act 2008, GDPR, and UK GDPR respectively.</div>
+        </div>
+      </div>
+
+      <div class="legal-divider"></div>
+
+      <!-- 2. DEFINITIONS -->
+      <div class="legal-section" id="pp-2">
+        <div class="legal-section-num"><div class="num-badge">2</div><span class="section-num-text">Section 2</span></div>
+        <h2>Key Definitions</h2>
+        <p>For the purposes of this Privacy Policy, the following terms have the meanings ascribed below:</p>
+        <div class="def-box"><div class="def-term">"Personal Data" or "Personal Information"</div><div class="def-text">Any information relating to an identified or identifiable natural person, including but not limited to name, email address, phone number, IP address, location data, or any combination thereof that can identify an individual directly or indirectly.</div></div>
+        <div class="def-box"><div class="def-term">"Processing"</div><div class="def-text">Any operation or set of operations performed on personal data, including collection, recording, storage, retrieval, use, disclosure, transmission, erasure, or destruction.</div></div>
+        <div class="def-box"><div class="def-term">"Cookies"</div><div class="def-text">Small text files placed on your device by our website that allow us to remember your preferences, analyse usage patterns, and improve your browsing experience.</div></div>
+        <div class="def-box"><div class="def-term">"Third-Party Service Providers"</div><div class="def-text">External companies or individuals engaged by DevlpCode to perform functions on our behalf, such as hosting, analytics, payment processing, or communication tools.</div></div>
+        <div class="def-box"><div class="def-term">"Client Data"</div><div class="def-text">Data provided to DevlpCode by a client organisation as part of a service engagement, including data relating to the client's own customers or users. DevlpCode processes Client Data strictly as a Data Processor under the client's instructions.</div></div>
+      </div>
+
+      <div class="legal-divider"></div>
+
+      <!-- 3. DATA WE COLLECT -->
+      <div class="legal-section" id="pp-3">
+        <div class="legal-section-num"><div class="num-badge">3</div><span class="section-num-text">Section 3</span></div>
+        <h2>Information We Collect</h2>
+        <h3>3.1 Information You Provide Directly</h3>
+        <p>When you interact with us through our website, forms, or communications, we may collect:</p>
+        <ul>
+          <li><strong>Identity Data:</strong> Full name, job title, company name</li>
+          <li><strong>Contact Data:</strong> Email address, phone number, WhatsApp number, postal address</li>
+          <li><strong>Project Data:</strong> Project description, budget range, technical requirements, timeline expectations</li>
+          <li><strong>Financial Data:</strong> Billing address, GST/PAN details for invoicing (we do not store card numbers — payments are processed by certified third-party gateways)</li>
+          <li><strong>Communication Data:</strong> Emails, meeting notes, feedback, support requests, and any attachments you share with us</li>
+          <li><strong>Account Data:</strong> Credentials for any project portals or collaboration tools we set up for your project</li>
+        </ul>
+        <h3>3.2 Information Collected Automatically</h3>
+        <p>When you visit our website, we automatically collect:</p>
+        <ul>
+          <li><strong>Technical Data:</strong> IP address, browser type and version, operating system, device type, screen resolution</li>
+          <li><strong>Usage Data:</strong> Pages visited, time spent on each page, referring URL, links clicked, scroll depth</li>
+          <li><strong>Location Data:</strong> Approximate geographic location derived from IP address (city/country level only)</li>
+          <li><strong>Cookie Data:</strong> Preferences and session identifiers stored via cookies (see Section 6)</li>
+        </ul>
+        <h3>3.3 Information from Third Parties</h3>
+        <p>We may receive information about you from:</p>
+        <ul>
+          <li>Business directories and professional networks (e.g. LinkedIn) when you contact us via those platforms</li>
+          <li>Referral partners or affiliates who introduce you to our services</li>
+          <li>Publicly available sources such as company websites, press releases, or regulatory filings</li>
+          <li>Analytics and advertising platforms we use (aggregated, anonymised data)</li>
+        </ul>
+        <div class="info-box amber">
+          <div class="info-box-icon">⚠️</div>
+          <div class="info-box-text"><strong>Sensitive Data</strong>We do not intentionally collect special categories of sensitive personal data (e.g. health information, religious beliefs, biometric data). Please do not share such information with us unless we specifically request it for a legitimate project purpose, in which case we will obtain your explicit consent.</div>
+        </div>
+      </div>
+
+      <div class="legal-divider"></div>
+
+      <!-- 4. HOW WE USE YOUR DATA -->
+      <div class="legal-section" id="pp-4">
+        <div class="legal-section-num"><div class="num-badge">4</div><span class="section-num-text">Section 4</span></div>
+        <h2>How We Use Your Information</h2>
+        <p>We use personal data only for the purposes for which it was collected and on a lawful basis. The table below summarises our key data uses and the corresponding legal basis:</p>
+        <div class="legal-table-wrap">
+          <table class="legal-table">
+            <thead>
+              <tr><th>Purpose of Processing</th><th>Legal Basis</th><th>Retention</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Responding to enquiries and project briefs</td><td>Legitimate interest / Contract</td><td>3 years</td></tr>
+              <tr><td>Delivering contracted services and projects</td><td>Performance of contract</td><td>7 years</td></tr>
+              <tr><td>Sending invoices and processing payments</td><td>Legal obligation / Contract</td><td>7 years</td></tr>
+              <tr><td>Sending service updates and project communications</td><td>Contract / Legitimate interest</td><td>Duration of engagement</td></tr>
+              <tr><td>Sending marketing newsletters and blog updates</td><td>Consent (opt-in)</td><td>Until unsubscribed</td></tr>
+              <tr><td>Improving our website and services</td><td>Legitimate interest</td><td>26 months</td></tr>
+              <tr><td>Complying with legal and regulatory obligations</td><td>Legal obligation</td><td>As required by law</td></tr>
+              <tr><td>Fraud prevention and security</td><td>Legitimate interest / Legal obligation</td><td>5 years</td></tr>
+              <tr><td>Portfolio and case study preparation (anonymised)</td><td>Legitimate interest / Consent</td><td>Ongoing (anonymised)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>We will never sell, rent, or trade your personal information to third parties for their marketing purposes.</p>
+      </div>
+
+      <div class="legal-divider"></div>
+
+      <!-- 5. SHARING DATA -->
+      <div class="legal-section" id="pp-5">
+        <div class="legal-section-num"><div class="num-badge">5</div><span class="section-num-text">Section 5</span></div>
+        <h2>Sharing &amp; Disclosure of Information</h2>
+        <p>DevlpCode does not disclose your personal data to third parties except in the following circumstances:</p>
+        <h3>5.1 Service Providers &amp; Subprocessors</h3>
+        <p>We engage reputable third-party providers who process data strictly on our behalf and under data processing agreements. These include:</p>
+        <ul>
+          <li><strong>Cloud Hosting:</strong> Amazon Web Services (AWS) — Singapore/Mumbai region</li>
+          <li><strong>Email Services:</strong> Google Workspace, Mailchimp</li>
+          <li><strong>Analytics:</strong> Google Analytics (anonymised), Hotjar</li>
+          <li><strong>Project Management:</strong> Notion, Linear, Slack (under signed DPAs)</li>
+          <li><strong>Payment Processing:</strong> Razorpay, Stripe (PCI-DSS certified)</li>
+          <li><strong>Video Conferencing:</strong> Google Meet, Zoom</li>
+          <li><strong>CRM:</strong> HubSpot (limited contact data)</li>
+        </ul>
+        <h3>5.2 Legal Requirements</h3>
+        <p>We may disclose your information where required to comply with any applicable law, court order, governmental or regulatory authority, or to enforce our legal rights and agreements.</p>
+        <h3>5.3 Business Transfers</h3>
+        <p>In the event of a merger, acquisition, or sale of all or part of our business, your data may be transferred to the successor entity, subject to equivalent privacy protections.</p>
+        <h3>5.4 With Your Consent</h3>
+        <p>We may share your information in any other circumstance with your prior explicit consent, for example when publishing a testimonial, case study, or client logo on our website.</p>
+        <div class="info-box green">
+          <div class="info-box-icon">✅</div>
+          <div class="info-box-text"><strong>No Data Selling</strong>DevlpCode will never sell, licence, or otherwise commercially exploit your personal data to any third party. We are not in the business of data brokering.</div>
+        </div>
+      </div>
+
+      <div class="legal-divider"></div>
+
+      <!-- 6. COOKIES -->
+      <div class="legal-section" id="pp-6">
+        <div class="legal-section-num"><div class="num-badge">6</div><span class="section-num-text">Section 6</span></div>
+        <h2>Cookies &amp; Tracking Technologies</h2>
+        <p>Our website uses cookies and similar tracking technologies. You can control cookie preferences through your browser settings or our cookie consent banner.</p>
+        <div class="legal-table-wrap">
+          <table class="legal-table">
+            <thead><tr><th>Cookie Type</th><th>Purpose</th><th>Duration</th><th>Opt-Out?</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Strictly Necessary</strong></td><td>Session management, security, form functionality</td><td>Session</td><td>No (required)</td></tr>
+              <tr><td><strong>Performance / Analytics</strong></td><td>Page views, traffic sources, user journeys (Google Analytics)</td><td>26 months</td><td>Yes</td></tr>
+              <tr><td><strong>Functional</strong></td><td>Remembering language preferences, previously entered form data</td><td>12 months</td><td>Yes</td></tr>
+              <tr><td><strong>Marketing / Targeting</strong></td><td>Remarketing audiences (Google Ads), LinkedIn Insight Tag</td><td>90 days</td><td>Yes</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>To opt out of Google Analytics tracking across all websites, you may install the <a href="https://tools.google.com/dlpage/gaoptout" style="color:var(--primary)">Google Analytics Opt-out Browser Add-on</a>.</p>
+      </div>
+
+      <div class="legal-divider"></div>
+
+      <!-- 7. DATA SECURITY -->
+      <div class="legal-section" id="pp-7">
+        <div class="legal-section-num"><div class="num-badge">7</div><span class="section-num-text">Section 7</span></div>
+        <h2>Data Security &amp; Storage</h2>
+        <p>We implement appropriate technical and organisational measures to protect your personal data against accidental or unlawful destruction, loss, alteration, unauthorised disclosure, or access. Our security measures include:</p>
+        <ul>
+          <li>All data in transit is encrypted using TLS 1.2 or higher (HTTPS)</li>
+          <li>Sensitive data at rest is encrypted using AES-256 encryption</li>
+          <li>Access to personal data is restricted to authorised personnel on a need-to-know basis</li>
+          <li>Multi-factor authentication (MFA) is enforced for all internal systems</li>
+          <li>Regular security audits, vulnerability assessments, and penetration testing</li>
+          <li>Secure data destruction procedures for data that is no longer required</li>
+          <li>Incident response procedures and breach notification protocols in place</li>
+        </ul>
+        <p><strong>Data Location:</strong> Your data is primarily stored on servers located in India (AWS Mumbai) and Singapore. For EU/UK clients, we offer data residency within the European Economic Area on request.</p>
+        <div class="info-box red">
+          <div class="info-box-icon">🔒</div>
+          <div class="info-box-text"><strong>Security Incident Notification</strong>In the event of a personal data breach that is likely to result in a risk to your rights and freedoms, we will notify affected individuals and relevant authorities within 72 hours of becoming aware of the breach, as required by applicable law.</div>
+        </div>
+      </div>
+
+      <div class="legal-divider"></div>
+
+      <!-- 8. YOUR RIGHTS -->
+      <div class="legal-section" id="pp-8">
+        <div class="legal-section-num"><div class="num-badge">8</div><span class="section-num-text">Section 8</span></div>
+        <h2>Your Privacy Rights</h2>
+        <p>Depending on your jurisdiction, you may have the following rights regarding your personal data:</p>
+        <div class="legal-table-wrap">
+          <table class="legal-table">
+            <thead><tr><th>Right</th><th>Description</th><th>How to Exercise</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Right of Access</strong></td><td>Obtain a copy of the personal data we hold about you</td><td>Email: privacy@devlpcode.com</td></tr>
+              <tr><td><strong>Right to Rectification</strong></td><td>Request correction of inaccurate or incomplete data</td><td>Email: privacy@devlpcode.com</td></tr>
+              <tr><td><strong>Right to Erasure</strong></td><td>Request deletion of your personal data ("right to be forgotten")</td><td>Email: privacy@devlpcode.com</td></tr>
+              <tr><td><strong>Right to Restrict Processing</strong></td><td>Ask us to limit how we use your data in certain circumstances</td><td>Email: privacy@devlpcode.com</td></tr>
+              <tr><td><strong>Right to Data Portability</strong></td><td>Receive your data in a structured, machine-readable format</td><td>Email: privacy@devlpcode.com</td></tr>
+              <tr><td><strong>Right to Object</strong></td><td>Object to processing based on legitimate interests or for direct marketing</td><td>Email: privacy@devlpcode.com</td></tr>
+              <tr><td><strong>Right to Withdraw Consent</strong></td><td>Withdraw consent at any time where processing is consent-based</td><td>Unsubscribe link or email</td></tr>
+              <tr><td><strong>Right Not to be Profiled</strong></td><td>Not to be subject to automated decision-making with legal effects</td><td>Email: privacy@devlpcode.com</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>We will respond to all legitimate privacy rights requests within <strong>30 days</strong> of receipt. We may require identity verification before fulfilling your request. We do not charge a fee for exercising your rights unless the request is manifestly unfounded or excessive.</p>
+        <p>If you are dissatisfied with our response, you have the right to lodge a complaint with the relevant supervisory authority in your jurisdiction (e.g., the Ministry of Electronics and Information Technology for India, the ICO for the UK, or your national Data Protection Authority for the EU).</p>
+      </div>
+
+      <div class="legal-divider"></div>
+
+      <!-- 9. RETENTION -->
+      <div class="legal-section" id="pp-9">
+        <div class="legal-section-num"><div class="num-badge">9</div><span class="section-num-text">Section 9</span></div>
+        <h2>Data Retention</h2>
+        <p>We retain personal data only for as long as necessary to fulfil the purposes for which it was collected, including legal, accounting, or reporting requirements. Our standard retention periods are:</p>
+        <ul>
+          <li><strong>Enquiry and pre-sales data:</strong> 3 years from last contact</li>
+          <li><strong>Active client project data:</strong> Duration of project plus 7 years</li>
+          <li><strong>Financial records and invoices:</strong> 7 years (as required under Indian tax law)</li>
+          <li><strong>Marketing consent records:</strong> Until consent is withdrawn, plus 1 year</li>
+          <li><strong>Website analytics data:</strong> 26 months (anonymised thereafter)</li>
+          <li><strong>Security logs:</strong> 12 months</li>
+          <li><strong>Job applications (unsuccessful):</strong> 6 months</li>
+        </ul>
+        <p>After the applicable retention period, personal data is securely deleted or irreversibly anonymised.</p>
+      </div>
+
+      <div class="legal-divider"></div>
+
+      <!-- 10. CHILDREN -->
+      <div class="legal-section" id="pp-10">
+        <div class="legal-section-num"><div class="num-badge">10</div><span class="section-num-text">Section 10</span></div>
+        <h2>Children's Privacy</h2>
+        <p>Our services are intended for business professionals and are not directed at individuals under the age of 18. We do not knowingly collect personal information from minors. If we become aware that we have inadvertently collected data from a child under 18, we will promptly delete such information.</p>
+        <p>If you believe we have collected information from a minor, please contact us immediately at <a href="mailto:privacy@devlpcode.com" style="color:var(--primary)">privacy@devlpcode.com</a>.</p>
+      </div>
+
+      <div class="legal-divider"></div>
+
+      <!-- 11. UPDATES -->
+      <div class="legal-section" id="pp-11">
+        <div class="legal-section-num"><div class="num-badge">11</div><span class="section-num-text">Section 11</span></div>
+        <h2>Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy periodically to reflect changes in our practices, technology, legal requirements, or other factors. When we make material changes, we will:</p>
+        <ul>
+          <li>Update the "Last Updated" date at the top of this page</li>
+          <li>Post a notice on our website for at least 30 days</li>
+          <li>Send an email notification to active clients and newsletter subscribers</li>
+        </ul>
+        <p>Your continued use of our services after the effective date of any changes constitutes your acceptance of the revised Privacy Policy. We encourage you to review this page periodically.</p>
+      </div>
+
+      <div class="legal-divider"></div>
+
+      <!-- CONTACT -->
+      <div class="legal-section" id="pp-12">
+        <div class="legal-section-num"><div class="num-badge">12</div><span class="section-num-text">Section 12</span></div>
+        <h2>Contact Our Privacy Team</h2>
+        <p>For any questions, concerns, or requests relating to your personal data or this Privacy Policy, please reach out to our dedicated privacy team:</p>
+        <div class="contact-block">
+          <h3>DevlpCode Privacy Office</h3>
+          <p>We aim to respond to all privacy-related enquiries within <strong style="color:var(--cyan)">5 business days</strong>.</p>
+          <div class="contact-block-grid">
+            <div class="contact-item"><div class="contact-item-label">Privacy Email</div><div class="contact-item-val"><a href="mailto:privacy@devlpcode.com">privacy@devlpcode.com</a></div></div>
+            <div class="contact-item"><div class="contact-item-label">Legal Enquiries</div><div class="contact-item-val"><a href="mailto:legal@devlpcode.com">legal@devlpcode.com</a></div></div>
+            <div class="contact-item"><div class="contact-item-label">Postal Address</div><div class="contact-item-val">123 Tech Park, Bawal<br>Haryana — 123401, India</div></div>
+            <div class="contact-item"><div class="contact-item-label">Phone</div><div class="contact-item-val"><a href="tel:+919876543210">+91 98877 63665</a></div></div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /panel-privacy -->
+
+
+    <!-- ═══════════════════════════════════════
+         TERMS OF SERVICE PANEL
+    ═══════════════════════════════════════ -->
+    <div class="tab-panel" id="panel-terms">
+
+      <button class="mobile-toc-toggle" id="mobileTocToggleT" onclick="toggleMobileToc()">
+        📋 Jump to Section
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="mobile-toc-panel" id="mobileTocPanelT"></div>
+
+      <div class="legal-actions">
+        <span class="legal-actions-label">This document was last updated on <strong>1 April 2025</strong></span>
+        <button class="action-btn" onclick="window.print()">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          Print / Save PDF
+        </button>
+        <a href="mailto:legal@devlpcode.com" class="action-btn">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Email Legal Team
+        </a>
+      </div>
+
+      <div class="effective-banner">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        PLEASE READ THESE TERMS OF SERVICE CAREFULLY. By engaging DevlpCode for any service, signing a proposal, making any payment, or using our website, you agree to be bound by these Terms. If you disagree, do not use our services.
+      </div>
+
+      <!-- T1 -->
+      <div class="legal-section" id="tos-1">
+        <div class="legal-section-num"><div class="num-badge">1</div><span class="section-num-text">Section 1</span></div>
+        <h2>Agreement &amp; Parties</h2>
+        <p>These Terms of Service ("Terms") constitute a legally binding agreement between <strong>Devlp Code Technologies</strong> ("DevlpCode," "we," "us," "our"), registered and operating from Bawal, Haryana, India, and you ("Client," "you," "your") — the individual, company, or other legal entity that engages our services.</p>
+        <p>These Terms apply to all services offered by DevlpCode, including but not limited to web development, mobile app development, cloud infrastructure, UI/UX design, e-commerce development, AI and automation solutions, consulting, and ongoing maintenance retainers.</p>
+        <p>Additional terms may be set out in a separate Statement of Work ("SOW"), Master Service Agreement ("MSA"), or Project Proposal, which shall be read in conjunction with these Terms. In case of conflict, the SOW/MSA shall take precedence for that specific engagement.</p>
+      </div>
+
+      <div class="legal-divider"></div>
+
+      <!-- T2 -->
+      <div class="legal-section" id="tos-2">
+        <div class="legal-section-num"><div class="num-badge">2</div><span class="section-num-text">Section 2</span></div>
+        <h2>Services &amp; Scope of Work</h2>
+        <h3>2.1 Service Description</h3>
+        <p>DevlpCode will provide the services described in the agreed-upon Project Proposal or Statement of Work (collectively, the "Project"). The scope, deliverables, timelines, and fees will be detailed in those documents.</p>
+        <h3>2.2 Scope Changes</h3>
+        <p>Any request for work outside the agreed scope ("Change Request") must be submitted in writing. DevlpCode will evaluate the Change Request and provide a revised timeline and cost estimate. Work will not commence on out-of-scope items until a Change Order is signed by both parties.</p>
+        <h3>2.3 Client Cooperation</h3>
+        <p>You agree to:</p>
+        <ul>
+          <li>Provide all content, assets, credentials, and information required by DevlpCode in a timely manner</li>
+          <li>Designate a named point of contact with authority to provide approvals and decisions</li>
+          <li>Review and approve deliverables within the timeframes specified in the project timeline</li>
+          <li>Attend scheduled review meetings and respond to communications within 2 business days</li>
+          <li>Notify DevlpCode promptly of any changes in project requirements, constraints, or priorities</li>
+        </ul>
+        <div class="info-box amber">
+          <div class="info-box-icon">⚠️</div>
+          <div class="info-box-text"><strong>Timeline Impact</strong>Delays caused by client non-responsiveness, late provision of materials, or delayed approvals may result in timeline extensions equivalent to the delay period. DevlpCode will not be held liable for such delays.</div>
+        </div>
+        <h3>2.4 Third-Party Services</h3>
+        <p>DevlpCode may integrate or recommend third-party services, APIs, or platforms. We are not responsible for the availability, performance, pricing changes, or discontinuation of third-party services. Any third-party licensing, subscription, or usage costs are the client's responsibility unless explicitly included in our proposal.</p>
+      </div>
+
+      <div class="legal-divider"></div>
+
+      <!-- T3 -->
+      <div class="legal-section" id="tos-3">
+        <div class="legal-section-num"><div class="num-badge">3</div><span class="section-num-text">Section 3</span></div>
+        <h2>Fees, Invoicing &amp; Payment</h2>
+        <h3>3.1 Fees</h3>
+        <p>All fees are as specified in the Project Proposal or SOW. All prices are exclusive of Goods and Services Tax (GST), which will be added at the applicable rate (currently 18% for software services). For international clients, GST is zero-rated for export of services subject to applicable conditions.</p>
+        <h3>3.2 Payment Schedule</h3>
+        <p>Unless otherwise agreed in writing, the standard payment schedule is:</p>
+        <ul>
+          <li><strong>30% Advance</strong> — Due upon signing of the proposal/contract, before work commences</li>
+          <li><strong>40% Milestone Payment</strong> — Due upon completion of the design phase / mid-project milestone</li>
+          <li><strong>30% Final Payment</strong> — Due upon project completion and delivery of all final assets</li>
+        </ul>
+        <p>For monthly retainer engagements, payment is due in advance on the 1st of each calendar month.</p>
+        <h3>3.3 Invoicing</h3>
+        <p>Invoices are issued electronically. Payment is due within <strong>7 business days</strong> of invoice date unless otherwise specified.</p>
+        <h3>3.4 Late Payment</h3>
+        <p>Invoices unpaid after the due date will attract a late payment fee of <strong>1.5% per month</strong> (18% per annum) on the outstanding balance. DevlpCode reserves the right to suspend all work until overdue invoices are settled in full.</p>
+        <h3>3.5 Payment Methods</h3>
+        <p>Accepted payment methods include: Bank Transfer (NEFT/RTGS/IMPS), UPI, Razorpay (Cards/NetBanking), Stripe (International Cards), Wise (International Wire). All banking charges are the client's responsibility.</p>
+        <h3>3.6 Currency</h3>
+        <p>Invoices are issued in Indian Rupees (INR) for domestic clients and in US Dollars (USD) or Great British Pounds (GBP) for international clients, as agreed in the proposal.</p>
+      </div>
+
+      <div class="legal-divider"></div>
+
+      <!-- T4 -->
+      <div class="legal-section" id="tos-4">
+        <div class="legal-section-num"><div class="num-badge">4</div><span class="section-num-text">Section 4</span></div>
+        <h2>Intellectual Property Rights</h2>
+        <h3>4.1 Client Content</h3>
+        <p>You retain all intellectual property rights in content, materials, data, and information you provide to DevlpCode. You grant DevlpCode a non-exclusive, royalty-free licence to use such materials solely for the purpose of delivering the services.</p>
+        <h3>4.2 Deliverables — Ownership Transfer</h3>
+        <p>Upon receipt of all outstanding payments in full, DevlpCode assigns to the client all intellectual property rights in the custom code, designs, and deliverables specifically created for and under the project ("Deliverables"). This assignment is worldwide, perpetual, irrevocable, and royalty-free.</p>
+        <h3>4.3 DevlpCode IP &amp; Pre-Existing Works</h3>
+        <p>The following are expressly excluded from the assignment in Section 4.2 and remain the sole property of DevlpCode:</p>
+        <ul>
+          <li>Pre-existing tools, frameworks, libraries, templates, and methodologies developed by DevlpCode prior to or independently of the project</li>
+          <li>General know-how, skills, experience, and techniques used in the performance of services</li>
+          <li>Open-source components, which are licensed under their respective open-source licences</li>
+          <li>DevlpCode's proprietary boilerplate code, internal utilities, and development frameworks</li>
+        </ul>
+        <p>DevlpCode grants the client a perpetual, non-exclusive, royalty-free licence to use any pre-existing DevlpCode IP incorporated into the Deliverables, solely for the client's internal business purposes.</p>
+        <h3>4.4 Portfolio Right</h3>
+        <p>Unless otherwise agreed in writing, DevlpCode reserves the right to display the completed project in its portfolio, website, case studies, and marketing materials. If you require confidentiality regarding the project, please notify us before project commencement and we will include appropriate NDA provisions.</p>
+        <h3>4.5 NDA</h3>
+        <p>Upon written request, DevlpCode will enter into a Mutual Non-Disclosure Agreement prior to commencing any discovery or project work. Standard NDA templates are available. Client-supplied NDA templates will also be considered.</p>
+      </div>
+
+      <div class="legal-divider"></div>
+
+      <!-- T5 -->
+      <div class="legal-section" id="tos-5">
+        <div class="legal-section-num"><div class="num-badge">5</div><span class="section-num-text">Section 5</span></div>
+        <h2>Representations &amp; Warranties</h2>
+        <h3>5.1 DevlpCode Warranties</h3>
+        <p>DevlpCode represents and warrants that:</p>
+        <ul>
+          <li>It has the full right, power, and authority to enter into these Terms and perform the services</li>
+          <li>The services will be performed in a professional and workmanlike manner consistent with industry standards</li>
+          <li>The Deliverables, to the best of our knowledge, will not infringe any third-party intellectual property rights</li>
+          <li>DevlpCode maintains appropriate insurance coverage for its operations</li>
+        </ul>
+        <h3>5.2 Client Warranties</h3>
+        <p>You represent and warrant that:</p>
+        <ul>
+          <li>You have the right to use and provide all content, data, and materials supplied to DevlpCode</li>
+          <li>Your use of the Deliverables will comply with all applicable laws and regulations</li>
+          <li>You will not use our services for any unlawful purpose, including but not limited to infringement of third-party rights, fraud, or spam</li>
+          <li>All information you provide to us is accurate, complete, and not misleading</li>
+        </ul>
+        <h3>5.3 Disclaimer of Warranties</h3>
+        <p>EXCEPT AS EXPRESSLY SET OUT IN THESE TERMS, DEVLPCODE PROVIDES SERVICES "AS IS" AND MAKES NO OTHER WARRANTIES, EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT. DEVLPCODE DOES NOT WARRANT THAT THE DELIVERABLES WILL BE ERROR-FREE OR THAT ANY WEBSITE OR APPLICATION WILL ACHIEVE ANY PARTICULAR BUSINESS RESULT OR COMMERCIAL OUTCOME.</p>
+      </div>
+
+      <div class="legal-divider"></div>
+
+      <!-- T6 -->
+      <div class="legal-section" id="tos-6">
+        <div class="legal-section-num"><div class="num-badge">6</div><span class="section-num-text">Section 6</span></div>
+        <h2>Limitation of Liability</h2>
+        <p>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW:</p>
+        <ul>
+          <li>DevlpCode's total aggregate liability to you for any claims arising under or in connection with these Terms or any project shall not exceed the total fees paid by you to DevlpCode in the three (3) months immediately preceding the event giving rise to the claim.</li>
+          <li>DevlpCode shall not be liable for any indirect, incidental, consequential, special, exemplary, or punitive damages, including loss of profit, loss of revenue, loss of data, loss of goodwill, business interruption, or cost of procurement of substitute services, even if advised of the possibility of such damages.</li>
+          <li>DevlpCode shall not be liable for any failure or delay in performance caused by factors beyond our reasonable control, including but not limited to acts of God, internet outages, third-party service failures, government actions, or force majeure events.</li>
+        </ul>
+        <div class="info-box blue">
+          <div class="info-box-icon">ℹ️</div>
+          <div class="info-box-text"><strong>Jurisdiction Note</strong>Some jurisdictions do not allow limitation of liability for certain types of damages. To the extent such laws apply, the limitations above shall apply to the fullest extent permitted by applicable law.</div>
+        </div>
+      </div>
+
+      <div class="legal-divider"></div>
+
+      <!-- T7 -->
+      <div class="legal-section" id="tos-7">
+        <div class="legal-section-num"><div class="num-badge">7</div><span class="section-num-text">Section 7</span></div>
+        <h2>Post-Launch Support &amp; Maintenance</h2>
+        <h3>7.1 Complimentary Post-Launch Support</h3>
+        <p>Unless otherwise specified, all completed projects include a complimentary post-launch support period during which DevlpCode will:</p>
+        <ul>
+          <li>Fix bugs and defects directly attributable to our development work at no additional charge</li>
+          <li>Address critical issues (site down, data loss, security breach) within 4 business hours</li>
+          <li>Address non-critical issues within 2 business days</li>
+        </ul>
+        <p>The support period is: <strong>15 days</strong> (Starter plan) / <strong>30 days</strong> (Professional plan) / <strong>90 days</strong> (Enterprise plan), commencing on the date of final delivery.</p>
+        <h3>7.2 Scope of Support</h3>
+        <p>Post-launch support covers bugs arising from DevlpCode's code. It does not cover:</p>
+        <ul>
+          <li>Issues caused by client-made changes to the codebase or configuration</li>
+          <li>Third-party plugin or API changes outside DevlpCode's control</li>
+          <li>New feature requests or enhancements (billed separately)</li>
+          <li>Issues arising from hosting provider outages or infrastructure changes</li>
+          <li>Content updates, data entry, or SEO optimisation</li>
+        </ul>
+        <h3>7.3 Ongoing Maintenance</h3>
+        <p>Beyond the complimentary support period, ongoing maintenance and development is available under a Monthly Retainer Agreement. Retainer terms are governed by a separate Retainer Agreement.</p>
+      </div>
+
+      <div class="legal-divider"></div>
+
+      <!-- T8 -->
+      <div class="legal-section" id="tos-8">
+        <div class="legal-section-num"><div class="num-badge">8</div><span class="section-num-text">Section 8</span></div>
+        <h2>Confidentiality</h2>
+        <p>Each party agrees to keep confidential all non-public information received from the other party in connection with the services ("Confidential Information") and to use such information solely for the purpose of performing its obligations under these Terms.</p>
+        <p>Confidential Information does not include information that:</p>
+        <ul>
+          <li>Is or becomes publicly known through no breach of this agreement</li>
+          <li>Is rightfully received from a third party without restriction</li>
+          <li>Was already known to the receiving party prior to disclosure</li>
+          <li>Is independently developed by the receiving party without reference to the Confidential Information</li>
+          <li>Is required to be disclosed by law, court order, or regulatory authority (provided the disclosing party gives prompt written notice to allow the other party to seek a protective order)</li>
+        </ul>
+        <p>This confidentiality obligation shall survive termination of the engagement for a period of <strong>3 years</strong>.</p>
+      </div>
+
+      <div class="legal-divider"></div>
+
+      <!-- T9 -->
+      <div class="legal-section" id="tos-9">
+        <div class="legal-section-num"><div class="num-badge">9</div><span class="section-num-text">Section 9</span></div>
+        <h2>Cancellation &amp; Termination</h2>
+        <h3>9.1 Termination by Client</h3>
+        <p>You may terminate a project engagement by providing <strong>14 days' written notice</strong>. Upon termination, you shall pay DevlpCode for all work completed to date, including work in progress valued on a proportional basis. All payments made prior to termination are non-refundable.</p>
+        <h3>9.2 Termination by DevlpCode</h3>
+        <p>DevlpCode may terminate an engagement with immediate effect if:</p>
+        <ul>
+          <li>You fail to pay any invoice within 30 days of the due date</li>
+          <li>You materially breach these Terms and fail to remedy the breach within 14 days of written notice</li>
+          <li>You become insolvent, enter administration, or are wound up</li>
+          <li>You engage in conduct that is unlawful, abusive, or harmful to DevlpCode's team or reputation</li>
+        </ul>
+        <h3>9.3 Effect of Termination</h3>
+        <p>Upon termination, DevlpCode will deliver all completed work and work-in-progress to the client upon receipt of all outstanding payments. Each party's rights and obligations that have accrued before termination shall not be affected. Clauses relating to IP, confidentiality, limitation of liability, and dispute resolution shall survive termination.</p>
+        <h3>9.4 Refunds</h3>
+        <p>Advance payments are non-refundable once work has commenced. If DevlpCode terminates the engagement without cause, any advance payments for work not yet started will be refunded pro-rata.</p>
+      </div>
+
+      <div class="legal-divider"></div>
+
+      <!-- T10 -->
+      <div class="legal-section" id="tos-10">
+        <div class="legal-section-num"><div class="num-badge">10</div><span class="section-num-text">Section 10</span></div>
+        <h2>Acceptable Use</h2>
+        <p>You agree not to use DevlpCode's services to build, support, or facilitate any product or service that:</p>
+        <ul>
+          <li>Violates any applicable local, national, or international law or regulation</li>
+          <li>Infringes the intellectual property rights of any third party</li>
+          <li>Distributes malware, spyware, ransomware, or any harmful software</li>
+          <li>Engages in phishing, fraud, identity theft, or deceptive practices</li>
+          <li>Sends unsolicited bulk emails (spam) or engages in mass marketing without consent</li>
+          <li>Promotes hate speech, discrimination, violence, or illegal activities</li>
+          <li>Enables gambling, adult content, or cryptocurrency schemes without explicit disclosure and legal compliance</li>
+          <li>Harms minors in any way</li>
+        </ul>
+        <p>DevlpCode reserves the right to immediately terminate any engagement if it discovers the services are being used for prohibited purposes, with no refund obligation.</p>
+      </div>
+
+      <div class="legal-divider"></div>
+
+      <!-- T11 -->
+      <div class="legal-section" id="tos-11">
+        <div class="legal-section-num"><div class="num-badge">11</div><span class="section-num-text">Section 11</span></div>
+        <h2>Dispute Resolution</h2>
+        <h3>11.1 Good-Faith Resolution</h3>
+        <p>In the event of any dispute arising out of or in connection with these Terms or any project, both parties agree to first attempt resolution in good faith through direct negotiation between senior representatives of each party for a period of at least 30 days.</p>
+        <h3>11.2 Mediation</h3>
+        <p>If the dispute is not resolved through negotiation, either party may refer the matter to mediation under the rules of a mutually agreed mediation body. Costs of mediation shall be shared equally unless otherwise agreed.</p>
+        <h3>11.3 Arbitration</h3>
+        <p>Any dispute not resolved through negotiation or mediation shall be finally settled by binding arbitration under the Arbitration and Conciliation Act, 1996 (India), as amended. The seat of arbitration shall be <strong>Gurugram, Haryana, India</strong>. The arbitration shall be conducted in English by a sole arbitrator agreed upon by both parties. The arbitral award shall be final and binding.</p>
+        <h3>11.4 Governing Law</h3>
+        <p>These Terms shall be governed by and construed in accordance with the laws of <strong>India</strong>, without regard to its conflict of law principles. For international clients, these Terms shall also comply with applicable data protection laws in your jurisdiction.</p>
+        <h3>11.5 Jurisdiction</h3>
+        <p>Subject to the arbitration clause above, both parties submit to the exclusive jurisdiction of the courts of <strong>Gurugram, Haryana, India</strong> for any matters that may be brought before a court.</p>
+      </div>
+
+      <div class="legal-divider"></div>
+
+      <!-- T12 -->
+      <div class="legal-section" id="tos-12">
+        <div class="legal-section-num"><div class="num-badge">12</div><span class="section-num-text">Section 12</span></div>
+        <h2>General Provisions</h2>
+        <h3>12.1 Entire Agreement</h3>
+        <p>These Terms, together with any applicable Project Proposal, SOW, or MSA, constitute the entire agreement between the parties with respect to the subject matter hereof and supersede all prior negotiations, representations, and agreements.</p>
+        <h3>12.2 Amendments</h3>
+        <p>DevlpCode may update these Terms at any time. Material changes will be communicated with at least 30 days' notice. Continued use of our services after the effective date constitutes acceptance. Changes to ongoing projects require written agreement from both parties.</p>
+        <h3>12.3 Severability</h3>
+        <p>If any provision of these Terms is found to be invalid or unenforceable, the remaining provisions shall continue in full force and effect. The invalid provision shall be modified to the minimum extent necessary to make it enforceable.</p>
+        <h3>12.4 Waiver</h3>
+        <p>No failure or delay by either party in exercising any right under these Terms shall constitute a waiver of that right. A waiver must be expressly made in writing and signed by the waiving party.</p>
+        <h3>12.5 Assignment</h3>
+        <p>You may not assign your rights or obligations under these Terms without DevlpCode's prior written consent. DevlpCode may assign its obligations to any successor entity or affiliate upon written notice.</p>
+        <h3>12.6 Force Majeure</h3>
+        <p>Neither party shall be liable for failure to perform its obligations to the extent caused by circumstances beyond its reasonable control, including natural disasters, war, government actions, internet outages, or pandemic. The affected party will notify the other party as soon as practicable and both parties will make reasonable efforts to mitigate the impact.</p>
+        <h3>12.7 Notices</h3>
+        <p>All formal notices under these Terms shall be in writing and delivered by email to the addresses on file, or by registered post to the addresses specified in the Project Proposal. Email notices are effective upon confirmation of delivery.</p>
+
+        <div class="contact-block" style="margin-top:36px">
+          <h3>Legal &amp; Contract Enquiries</h3>
+          <p>For any questions about these Terms of Service, contract negotiations, or legal matters:</p>
+          <div class="contact-block-grid">
+            <div class="contact-item"><div class="contact-item-label">Legal Email</div><div class="contact-item-val"><a href="mailto:legal@devlpcode.com">legal@devlpcode.com</a></div></div>
+            <div class="contact-item"><div class="contact-item-label">General Contact</div><div class="contact-item-val"><a href="mailto:hello@devlpcode.com">hello@devlpcode.com</a></div></div>
+            <div class="contact-item"><div class="contact-item-label">Registered Address</div><div class="contact-item-val">123 Tech Park, Bawal<br>Haryana — 123401, India</div></div>
+            <div class="contact-item"><div class="contact-item-label">Phone</div><div class="contact-item-val"><a href="tel:+919876543210">+91 98877 63665</a></div></div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /panel-terms -->
+  </main>
+</div><!-- /legal-layout -->
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <a href="index.html" class="logo footer-logo">DevlpCode</a>
+      <p class="footer-tagline">Building digital excellence,<br>one project at a time.</p>
+      <div class="social-links">
+        <a href="#" class="social-icon" aria-label="LinkedIn"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
+        <a href="#" class="social-icon" aria-label="GitHub"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg></a>
+        <a href="#" class="social-icon" aria-label="Twitter"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg></a>
+        <a href="#" class="social-icon" aria-label="Instagram"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4 class="footer-heading">Services</h4>
+      <ul><li><a href="services.html">Web Development</a></li><li><a href="services.html">Mobile Apps</a></li><li><a href="services.html">Cloud & DevOps</a></li><li><a href="services.html">E-Commerce</a></li><li><a href="services.html">AI & Automation</a></li><li><a href="services.html">UI/UX Design</a></li></ul>
+    </div>
+    <div class="footer-col">
+      <h4 class="footer-heading">Company</h4>
+      <ul><li><a href="about.html">About</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li><li><a href="legal.html">Legal</a></li></ul>
+    </div>
+    <div class="footer-col">
+      <h4 class="footer-heading">Contact</h4>
+      <p>hello@devlpcode.com</p><p>+91 98877 63665</p><p>Bawal, Haryana, India 123401</p><p>Mon–Fri, 10am–7pm IST</p>
+    </div>
+  </div>
+  <div class="footer-bottom"><div class="container"><p>© 2025 DevlpCode. All rights reserved. | <a href="legal.html">Privacy Policy</a> | <a href="legal.html">Terms of Service</a></p></div></div>
+</footer>
+
+<script src="js/global.js"></script>
+<script>
+// ── Tab Switching ──
+function switchTab(tab) {
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+  document.querySelector(`[data-tab="${tab}"]`).classList.add('active');
+  document.getElementById(`panel-${tab}`).classList.add('active');
+  buildSidebar(tab);
+  window.scrollTo({ top: document.querySelector('.tab-bar').offsetTop - 72, behavior: 'smooth' });
+}
+
+// ── Build Dynamic Sidebar ──
+const tocData = {
+  privacy: [
+    { id: 'pp-1',  num: '01', label: 'Introduction & Who We Are' },
+    { id: 'pp-2',  num: '02', label: 'Key Definitions' },
+    { id: 'pp-3',  num: '03', label: 'Information We Collect' },
+    { id: 'pp-4',  num: '04', label: 'How We Use Your Information' },
+    { id: 'pp-5',  num: '05', label: 'Sharing & Disclosure' },
+    { id: 'pp-6',  num: '06', label: 'Cookies & Tracking' },
+    { id: 'pp-7',  num: '07', label: 'Data Security & Storage' },
+    { id: 'pp-8',  num: '08', label: 'Your Privacy Rights' },
+    { id: 'pp-9',  num: '09', label: 'Data Retention' },
+    { id: 'pp-10', num: '10', label: "Children's Privacy" },
+    { id: 'pp-11', num: '11', label: 'Policy Changes' },
+    { id: 'pp-12', num: '12', label: 'Contact Our Privacy Team' },
+  ],
+  terms: [
+    { id: 'tos-1',  num: '01', label: 'Agreement & Parties' },
+    { id: 'tos-2',  num: '02', label: 'Services & Scope of Work' },
+    { id: 'tos-3',  num: '03', label: 'Fees, Invoicing & Payment' },
+    { id: 'tos-4',  num: '04', label: 'Intellectual Property Rights' },
+    { id: 'tos-5',  num: '05', label: 'Representations & Warranties' },
+    { id: 'tos-6',  num: '06', label: 'Limitation of Liability' },
+    { id: 'tos-7',  num: '07', label: 'Post-Launch Support' },
+    { id: 'tos-8',  num: '08', label: 'Confidentiality' },
+    { id: 'tos-9',  num: '09', label: 'Cancellation & Termination' },
+    { id: 'tos-10', num: '10', label: 'Acceptable Use' },
+    { id: 'tos-11', num: '11', label: 'Dispute Resolution' },
+    { id: 'tos-12', num: '12', label: 'General Provisions' },
+  ]
+};
+
+function buildSidebar(tab) {
+  const sidebar = document.getElementById('legalSidebar');
+  const items = tocData[tab];
+  const label = tab === 'privacy' ? 'PRIVACY POLICY' : 'TERMS OF SERVICE';
+  sidebar.innerHTML = `<div class="toc-label">${label}</div>` +
+    items.map(i =>
+      `<a href="#${i.id}" class="toc-link" data-target="${i.id}">
+        <span class="toc-num">${i.num}</span>${i.label}
+      </a>`
+    ).join('') +
+    `<div class="toc-divider"></div>
+     <div class="toc-section-label">OTHER DOCS</div>
+     <a href="legal.html" class="toc-link" style="font-size:0.78rem;color:#9ca3af">
+       <span class="toc-num" style="background:transparent;color:#9ca3af">↗</span>
+       ${tab === 'privacy' ? 'Terms of Service' : 'Privacy Policy'}
+     </a>`;
+
+  // Mobile TOC
+  const mobilePanel = document.getElementById('mobileTocPanel') || document.getElementById('mobileTocPanelT');
+  if (mobilePanel) {
+    mobilePanel.innerHTML = items.map(i =>
+      `<a href="#${i.id}" class="toc-link" onclick="toggleMobileToc()" style="font-size:0.82rem">
+        <span class="toc-num">${i.num}</span>${i.label}
+      </a>`
+    ).join('');
+  }
+
+  // Active link tracking on scroll
+  setupScrollSpy(items.map(i => i.id));
+}
+
+function setupScrollSpy(ids) {
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        document.querySelectorAll('.toc-link').forEach(l => l.classList.remove('active'));
+        const active = document.querySelector(`.toc-link[data-target="${entry.target.id}"]`);
+        if (active) active.classList.add('active');
+      }
+    });
+  }, { rootMargin: '-10% 0px -80% 0px' });
+
+  ids.forEach(id => {
+    const el = document.getElementById(id);
+    if (el) observer.observe(el);
+  });
+}
+
+// ── Mobile TOC ──
+function toggleMobileToc() {
+  const toggle = document.getElementById('mobileTocToggle') || document.getElementById('mobileTocToggleT');
+  const panel = document.getElementById('mobileTocPanel') || document.getElementById('mobileTocPanelT');
+  if (toggle) toggle.classList.toggle('open');
+  if (panel) panel.classList.toggle('show');
+}
+
+// ── Smooth anchor scroll ──
+document.addEventListener('click', e => {
+  const link = e.target.closest('a[href^="#"]');
+  if (!link) return;
+  e.preventDefault();
+  const target = document.getElementById(link.getAttribute('href').slice(1));
+  if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+});
+
+// ── Init ──
+buildSidebar('privacy');
+</script>
+</body>
+</html>
